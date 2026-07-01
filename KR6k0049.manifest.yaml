@@ -1,0 +1,2773 @@
+canonical_identifier: bkk:krp/KR6k0049/v1
+canonical_location: https://kanripo.org/bkk/KR6k0049/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 新刪定四分僧戒本
+  identifiers:
+    alt_id:
+    - X39n0707
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X39/X39n0707.xml
+    old_id: X39n0707
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0049_000.yaml, hash: 'sha256:e8f9627d3d47573d8284d320907905ce78ca6499eb64724526076c90e47c5348'}
+  - {seq: 1, filename: KR6k0049_001.yaml, hash: 'sha256:f5e6ee2d3e1ad880fd52c7244e810d39f7722af3b0950e0b7fce05936d5ed6a2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0049_000.markers.yaml, hash: 'sha256:57c171d1b73c75d7e47569d66da1362f66c8454de9b4046d0442a3cda0cb8a69'}
+  - {seq: 1, role: markers, filename: assets/KR6k0049_001.markers.yaml, hash: 'sha256:089394e5b4788d30516fff986e657e4dfb1a8f389ce4cb7bbb33d547832eaef4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0049_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 707-A 新刪定四分僧戒本序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 11263
+  label: 四分戒本
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 戒經序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-2
+    span:
+    - body
+    - 555
+    - 555
+  label: 四波羅夷法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-3
+    span:
+    - body
+    - 573
+    - 573
+  label: 婬戒第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-4
+    span:
+    - body
+    - 610
+    - 610
+  label: 盜戒第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-5
+    span:
+    - body
+    - 670
+    - 670
+  label: 殺人戒第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-6
+    span:
+    - body
+    - 728
+    - 728
+  label: 大妄語戒第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-7
+    span:
+    - body
+    - 877
+    - 877
+  label: 十三僧伽婆尸沙法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-8
+    span:
+    - body
+    - 898
+    - 898
+  label: 故失精戒第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-9
+    span:
+    - body
+    - 920
+    - 920
+  label: 摩觸女人戒第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-10
+    span:
+    - body
+    - 951
+    - 951
+  label: 與女人麤語戒第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-11
+    span:
+    - body
+    - 979
+    - 979
+  label: 向女嘆身索供戒第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-12
+    span:
+    - body
+    - 1036
+    - 1036
+  label: 媒人戒第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-13
+    span:
+    - body
+    - 1080
+    - 1080
+  label: 無主僧不處分過量房戒第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-14
+    span:
+    - body
+    - 1180
+    - 1180
+  label: 有主僧不處分房戒第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-15
+    span:
+    - body
+    - 1253
+    - 1253
+  label: 無根謗他重罪戒第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-16
+    span:
+    - body
+    - 1318
+    - 1318
+  label: 假根謗戒第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-17
+    span:
+    - body
+    - 1390
+    - 1390
+  label: 破僧違諫戒第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-18
+    span:
+    - body
+    - 1514
+    - 1514
+  label: 助破僧違諫戒第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-19
+    span:
+    - body
+    - 1706
+    - 1706
+  label: 汙家擯謗違僧諫戒第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-20
+    span:
+    - body
+    - 1896
+    - 1896
+  label: 惡性拒僧違諫戒第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-21
+    span:
+    - body
+    - 2178
+    - 2178
+  label: 二不定法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-22
+    span:
+    - body
+    - 2195
+    - 2195
+  label: 屏處不定
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-23
+    span:
+    - body
+    - 2300
+    - 2300
+  label: 露處不定
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-24
+    span:
+    - body
+    - 2433
+    - 2433
+  label: 三十尼薩耆波逸提法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-25
+    span:
+    - body
+    - 2455
+    - 2455
+  label: 長衣過限戒第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-26
+    span:
+    - body
+    - 2494
+    - 2494
+  label: 離三衣宿戒第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-27
+    span:
+    - body
+    - 2535
+    - 2535
+  label: 月望衣戒第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-28
+    span:
+    - body
+    - 2591
+    - 2591
+  label: 取非親尼衣戒第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-29
+    span:
+    - body
+    - 2619
+    - 2619
+  label: 使非親尼浣故衣戒第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-30
+    span:
+    - body
+    - 2651
+    - 2651
+  label: 從非親俗人乞衣戒第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-31
+    span:
+    - body
+    - 2699
+    - 2699
+  label: 過分取衣戒第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-32
+    span:
+    - body
+    - 2749
+    - 2749
+  label: 勸增衣價戒第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-33
+    span:
+    - body
+    - 2810
+    - 2810
+  label: 勸二家增衣價戒第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-34
+    span:
+    - body
+    - 2879
+    - 2879
+  label: 過限忽切索衣價戒第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-35
+    span:
+    - body
+    - 3124
+    - 3124
+  label: 乞蠶綿作袈裟戒第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-36
+    span:
+    - body
+    - 3152
+    - 3152
+  label: 黑毛臥具戒第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-37
+    span:
+    - body
+    - 3180
+    - 3180
+  label: 白毛三衣戒第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-38
+    span:
+    - body
+    - 3237
+    - 3237
+  label: 減六年作三衣戒第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-39
+    span:
+    - body
+    - 3280
+    - 3280
+  label: 不貼坐具戒第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-40
+    span:
+    - body
+    - 3336
+    - 3336
+  label: 持羊毛過限戒第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-41
+    span:
+    - body
+    - 3376
+    - 3376
+  label: 使非親尼浣染毛戒第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-42
+    span:
+    - body
+    - 3409
+    - 3409
+  label: 畜錢寶戒第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-43
+    span:
+    - body
+    - 3441
+    - 3441
+  label: 貿寶戒第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-44
+    span:
+    - body
+    - 3463
+    - 3463
+  label: 販賣戒第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-45
+    span:
+    - body
+    - 3483
+    - 3483
+  label: 畜長󰊇過限戒第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-46
+    span:
+    - body
+    - 3514
+    - 3514
+  label: 乞󰊇戒第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-47
+    span:
+    - body
+    - 3568
+    - 3568
+  label: 自乞縷使非親織戒第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-48
+    span:
+    - body
+    - 3603
+    - 3603
+  label: 勸織師增衣縷戒第二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-49
+    span:
+    - body
+    - 3688
+    - 3688
+  label: 奪衣戒第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-50
+    span:
+    - body
+    - 3728
+    - 3728
+  label: 畜七日藥過限戒第二十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-51
+    span:
+    - body
+    - 3766
+    - 3766
+  label: 過前求雨衣過前用戒第二十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-52
+    span:
+    - body
+    - 3819
+    - 3819
+  label: 過前受急施衣過後畜戒第二十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-53
+    span:
+    - body
+    - 3865
+    - 3865
+  label: 有難蘭若離衣戒第二十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-54
+    span:
+    - body
+    - 3943
+    - 3943
+  label: 迴僧物入己戒第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-55
+    span:
+    - body
+    - 4014
+    - 4014
+  label: 九十波逸提法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-56
+    span:
+    - body
+    - 4033
+    - 4033
+  label: 小忘語戒第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-57
+    span:
+    - body
+    - 4050
+    - 4050
+  label: 罵戒第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-58
+    span:
+    - body
+    - 4066
+    - 4066
+  label: 兩舌戒第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-59
+    span:
+    - body
+    - 4081
+    - 4081
+  label: 共女人宿戒第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-60
+    span:
+    - body
+    - 4101
+    - 4101
+  label: 共未受具人宿過限戒第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-61
+    span:
+    - body
+    - 4133
+    - 4133
+  label: 與未具人同誦戒第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-62
+    span:
+    - body
+    - 4157
+    - 4157
+  label: 向非具人說麤罪戒第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-63
+    span:
+    - body
+    - 4192
+    - 4192
+  label: 實得道向未具者說戒第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-64
+    span:
+    - body
+    - 4230
+    - 4230
+  label: 與女人說法過限戒第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-65
+    span:
+    - body
+    - 4260
+    - 4260
+  label: 掘地戒第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-66
+    span:
+    - body
+    - 4280
+    - 4280
+  label: 壞生種戒第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-67
+    span:
+    - body
+    - 4298
+    - 4298
+  label: 身口綺戒第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-68
+    span:
+    - body
+    - 4318
+    - 4318
+  label: 嫌罵僧知事戒第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-69
+    span:
+    - body
+    - 4339
+    - 4339
+  label: 露敷僧物戒第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-70
+    span:
+    - body
+    - 4381
+    - 4381
+  label: 覆處敷僧物戒第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-71
+    span:
+    - body
+    - 4429
+    - 4429
+  label: 強敷戒第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-72
+    span:
+    - body
+    - 4482
+    - 4482
+  label: 牽他出僧房戒第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-73
+    span:
+    - body
+    - 4517
+    - 4517
+  label: 坐脫脚牀戒第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-74
+    span:
+    - body
+    - 4548
+    - 4548
+  label: 用蟲水戒第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-75
+    span:
+    - body
+    - 4576
+    - 4576
+  label: 覆屋過三節戒第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-76
+    span:
+    - body
+    - 4615
+    - 4615
+  label: 輒教尼戒第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-77
+    span:
+    - body
+    - 4638
+    - 4638
+  label: 與尼說法至日暮戒第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-78
+    span:
+    - body
+    - 4669
+    - 4669
+  label: 譏教尼人戒第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-79
+    span:
+    - body
+    - 4704
+    - 4704
+  label: 與非親尼衣戒第二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-80
+    span:
+    - body
+    - 4731
+    - 4731
+  label: 與非親尼作衣戒第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-81
+    span:
+    - body
+    - 4758
+    - 4758
+  label: 獨與尼屏露坐戒第二十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-82
+    span:
+    - body
+    - 4785
+    - 4785
+  label: 與尼期行戒第二十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-83
+    span:
+    - body
+    - 4828
+    - 4828
+  label: 與尼同船戒第二十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-84
+    span:
+    - body
+    - 4862
+    - 4862
+  label: 食尼嘆食戒第二十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-85
+    span:
+    - body
+    - 4895
+    - 4895
+  label: 與女人期同行戒第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-86
+    span:
+    - body
+    - 4923
+    - 4923
+  label: 施一食處過受戒第三十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-87
+    span:
+    - body
+    - 4953
+    - 4953
+  label: 展轉食戒第三十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-88
+    span:
+    - body
+    - 4987
+    - 4987
+  label: 別眾食戒第三十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-89
+    span:
+    - body
+    - 5035
+    - 5035
+  label: 取歸婦賈客食戒第三十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-90
+    span:
+    - body
+    - 5091
+    - 5091
+  label: 足食戒第三十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-91
+    span:
+    - body
+    - 5119
+    - 5119
+  label: 勸足食戒第三十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-92
+    span:
+    - body
+    - 5169
+    - 5169
+  label: 非時食戒第三十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-93
+    span:
+    - body
+    - 5187
+    - 5187
+  label: 食殘宿戒第三十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-94
+    span:
+    - body
+    - 5206
+    - 5206
+  label: 不受食戒第三十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-95
+    span:
+    - body
+    - 5233
+    - 5233
+  label: 索美食戒第四十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-96
+    span:
+    - body
+    - 5261
+    - 5261
+  label: 與外道食戒第四十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-97
+    span:
+    - body
+    - 5285
+    - 5285
+  label: 不囑同利入聚戒第四十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-98
+    span:
+    - body
+    - 5337
+    - 5337
+  label: 食家強坐戒第四十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-99
+    span:
+    - body
+    - 5361
+    - 5361
+  label: 屏與女坐戒第四十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-100
+    span:
+    - body
+    - 5386
+    - 5386
+  label: 獨與女人坐戒第四十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-101
+    span:
+    - body
+    - 5410
+    - 5410
+  label: 驅他出聚戒第四十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-102
+    span:
+    - body
+    - 5482
+    - 5482
+  label: 過受四月藥請戒第四十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-103
+    span:
+    - body
+    - 5524
+    - 5524
+  label: 觀軍戒第四十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-104
+    span:
+    - body
+    - 5545
+    - 5545
+  label: 有緣軍中過限戒第四十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-105
+    span:
+    - body
+    - 5576
+    - 5576
+  label: 觀軍合戰戒第五十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-106
+    span:
+    - body
+    - 5613
+    - 5613
+  label: 飲酒戒第五十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-107
+    span:
+    - body
+    - 5629
+    - 5629
+  label: 水中戲戒第五十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-108
+    span:
+    - body
+    - 5647
+    - 5647
+  label: 擊攊戒第五十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-109
+    span:
+    - body
+    - 5664
+    - 5664
+  label: 不受諫戒第五十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-110
+    span:
+    - body
+    - 5682
+    - 5682
+  label: 怖比丘戒第五十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-111
+    span:
+    - body
+    - 5702
+    - 5702
+  label: 半月俗過戒第五十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-112
+    span:
+    - body
+    - 5753
+    - 5753
+  label: 露地然火戒第五十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-113
+    span:
+    - body
+    - 5789
+    - 5789
+  label: 藏他衣󰊇戒第五十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-114
+    span:
+    - body
+    - 5824
+    - 5824
+  label: 真實淨不語取戒第五十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-115
+    span:
+    - body
+    - 5864
+    - 5864
+  label: 著新衣戒第六十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-116
+    span:
+    - body
+    - 5912
+    - 5912
+  label: 奪畜生命戒第六十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-117
+    span:
+    - body
+    - 5933
+    - 5933
+  label: 飲蟲水戒第六十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-118
+    span:
+    - body
+    - 5954
+    - 5954
+  label: 疑惱比丘戒第六十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-119
+    span:
+    - body
+    - 5981
+    - 5981
+  label: 覆他麤罪戒第六十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-120
+    span:
+    - body
+    - 6007
+    - 6007
+  label: 與年不滿戒第六十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-121
+    span:
+    - body
+    - 6055
+    - 6055
+  label: 發諍戒第六十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-122
+    span:
+    - body
+    - 6081
+    - 6081
+  label: 與賊期行戒第六十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-123
+    span:
+    - body
+    - 6109
+    - 6109
+  label: 惡見違諫戒第六十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-124
+    span:
+    - body
+    - 6217
+    - 6217
+  label: 隨舉戒第六十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-125
+    span:
+    - body
+    - 6257
+    - 6257
+  label: 隨擯沙彌戒第七十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-126
+    span:
+    - body
+    - 6434
+    - 6434
+  label: 拒勸學戒第七十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-127
+    span:
+    - body
+    - 6488
+    - 6488
+  label: 毀毗尼戒第七十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-128
+    span:
+    - body
+    - 6533
+    - 6533
+  label: 恐舉先言戒第七十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-129
+    span:
+    - body
+    - 6640
+    - 6640
+  label: 同羯磨後悔戒第七十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-130
+    span:
+    - body
+    - 6676
+    - 6676
+  label: 不與欲戒第七十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-131
+    span:
+    - body
+    - 6700
+    - 6700
+  label: 與欲後悔戒第七十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-132
+    span:
+    - body
+    - 6722
+    - 6722
+  label: 屏聽四諍戒第七十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-133
+    span:
+    - body
+    - 6751
+    - 6751
+  label: 瞋打比丘戒第七十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-134
+    span:
+    - body
+    - 6774
+    - 6774
+  label: 摶比丘戒第七十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-135
+    span:
+    - body
+    - 6798
+    - 6798
+  label: 無根僧殘謗戒第八十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-136
+    span:
+    - body
+    - 6828
+    - 6828
+  label: 突入王宮戒第八十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-137
+    span:
+    - body
+    - 6862
+    - 6862
+  label: 捉寶戒第八十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-138
+    span:
+    - body
+    - 6932
+    - 6932
+  label: 非時入聚落戒第八十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-139
+    span:
+    - body
+    - 6959
+    - 6959
+  label: 過量牀足戒八十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-140
+    span:
+    - body
+    - 6994
+    - 6994
+  label: 兜羅綿貯牀褥戒八十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-141
+    span:
+    - body
+    - 7025
+    - 7025
+  label: 骨牙角鍼筒戒第八十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-142
+    span:
+    - body
+    - 7052
+    - 7052
+  label: 過量尼師壇戒第八十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-143
+    span:
+    - body
+    - 7102
+    - 7102
+  label: 覆瘡衣過量戒第八十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-144
+    span:
+    - body
+    - 7143
+    - 7143
+  label: 雨浴衣過量戒第八十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-145
+    span:
+    - body
+    - 7185
+    - 7185
+  label: 與佛等量作衣戒第九十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-146
+    span:
+    - body
+    - 7268
+    - 7268
+  label: 四波羅提提舍尼法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-147
+    span:
+    - body
+    - 7289
+    - 7289
+  label: 在俗家從非親尼取食戒第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-148
+    span:
+    - body
+    - 7354
+    - 7354
+  label: 在俗家偏心授食戒第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-149
+    span:
+    - body
+    - 7452
+    - 7452
+  label: 學家過受戒第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-150
+    span:
+    - body
+    - 7520
+    - 7520
+  label: 有難蘭若受食戒第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-151
+    span:
+    - body
+    - 7651
+    - 7651
+  label: 眾學法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-152
+    span:
+    - body
+    - 7667
+    - 7667
+  label: 齊整著涅槃僧戒第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-153
+    span:
+    - body
+    - 7684
+    - 7684
+  label: 齊整著三衣戒第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-154
+    span:
+    - body
+    - 7700
+    - 7700
+  label: 反抄衣戒第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-155
+    span:
+    - body
+    - 7718
+    - 7718
+  label: 反抄衣坐戒第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-156
+    span:
+    - body
+    - 7737
+    - 7737
+  label: 衣纏頸戒第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-157
+    span:
+    - body
+    - 7755
+    - 7755
+  label: 衣纏頸坐戒第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-158
+    span:
+    - body
+    - 7774
+    - 7774
+  label: 覆頭戒第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-159
+    span:
+    - body
+    - 7790
+    - 7790
+  label: 覆頭坐戒第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-160
+    span:
+    - body
+    - 7807
+    - 7807
+  label: 跳行戒第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-161
+    span:
+    - body
+    - 7823
+    - 7823
+  label: 跳行坐戒第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-162
+    span:
+    - body
+    - 7840
+    - 7840
+  label: 蹲坐戒第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-163
+    span:
+    - body
+    - 7857
+    - 7857
+  label: 叉腰戒第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-164
+    span:
+    - body
+    - 7874
+    - 7874
+  label: 叉腰坐戒第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-165
+    span:
+    - body
+    - 7892
+    - 7892
+  label: 搖身戒第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-166
+    span:
+    - body
+    - 7909
+    - 7909
+  label: 搖身坐戒第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-167
+    span:
+    - body
+    - 7927
+    - 7927
+  label: 掉臂戒第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-168
+    span:
+    - body
+    - 7944
+    - 7944
+  label: 掉臂坐戒第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-169
+    span:
+    - body
+    - 7962
+    - 7962
+  label: 覆身戒第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-170
+    span:
+    - body
+    - 7978
+    - 7978
+  label: 覆身坐戒第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-171
+    span:
+    - body
+    - 7995
+    - 7995
+  label: 左右顧視戒第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-172
+    span:
+    - body
+    - 8016
+    - 8016
+  label: 左右顧視坐戒第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-173
+    span:
+    - body
+    - 8039
+    - 8039
+  label: 靜默戒第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-174
+    span:
+    - body
+    - 8055
+    - 8055
+  label: 靜默坐戒第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-175
+    span:
+    - body
+    - 8072
+    - 8072
+  label: 戲笑戒第二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-176
+    span:
+    - body
+    - 8090
+    - 8090
+  label: 戲笑坐戒第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-177
+    span:
+    - body
+    - 8109
+    - 8109
+  label: 用意受食戒第二十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-178
+    span:
+    - body
+    - 8125
+    - 8125
+  label: 平󰊇受飯戒第二十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-179
+    span:
+    - body
+    - 8139
+    - 8139
+  label: 平󰊇受羮戒第二十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-180
+    span:
+    - body
+    - 8153
+    - 8153
+  label: 羮飯等食戒第二十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-181
+    span:
+    - body
+    - 8169
+    - 8169
+  label: 以次食戒第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-182
+    span:
+    - body
+    - 8182
+    - 8182
+  label: 不挑盋中央食戒第三十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-183
+    span:
+    - body
+    - 8202
+    - 8202
+  label: 索羮飯戒第三十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-184
+    span:
+    - body
+    - 8222
+    - 8222
+  label: 飯覆羮戒第三十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-185
+    span:
+    - body
+    - 8242
+    - 8242
+  label: 視比座盋戒第三十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-186
+    span:
+    - body
+    - 8264
+    - 8264
+  label: 繫盋想食戒第三十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-187
+    span:
+    - body
+    - 8280
+    - 8280
+  label: 大摶食戒第三十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-188
+    span:
+    - body
+    - 8297
+    - 8297
+  label: 張口待食戒第三十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-189
+    span:
+    - body
+    - 8316
+    - 8316
+  label: 含飯語戒第三十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-190
+    span:
+    - body
+    - 8332
+    - 8332
+  label: 遙擲口中食戒第三十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-191
+    span:
+    - body
+    - 8352
+    - 8352
+  label: 遺落食戒第四十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-192
+    span:
+    - body
+    - 8368
+    - 8368
+  label: 頰食戒第四十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-193
+    span:
+    - body
+    - 8383
+    - 8383
+  label: 嚼飯作聲戒第四十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-194
+    span:
+    - body
+    - 8401
+    - 8401
+  label: 噏飯食戒第四十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-195
+    span:
+    - body
+    - 8417
+    - 8417
+  label: 舌䑛食戒第四十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-196
+    span:
+    - body
+    - 8433
+    - 8433
+  label: 振手食戒第四十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-197
+    span:
+    - body
+    - 8449
+    - 8449
+  label: 把散飯食戒第四十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-198
+    span:
+    - body
+    - 8468
+    - 8468
+  label: 汙手捉食器戒第四十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-199
+    span:
+    - body
+    - 8488
+    - 8488
+  label: 棄洗󰊇水戒第四十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-200
+    span:
+    - body
+    - 8509
+    - 8509
+  label: 生艸上大小便戒第四十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-201
+    span:
+    - body
+    - 8535
+    - 8535
+  label: 水中大小便戒第五十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-202
+    span:
+    - body
+    - 8559
+    - 8559
+  label: 立大小便戒第五十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-203
+    span:
+    - body
+    - 8579
+    - 8579
+  label: 反抄衣人說法戒第五十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-204
+    span:
+    - body
+    - 8604
+    - 8604
+  label: 衣纏頸人說法戒第五十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-205
+    span:
+    - body
+    - 8629
+    - 8629
+  label: 覆頭人說法戒第五十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-206
+    span:
+    - body
+    - 8652
+    - 8652
+  label: 裹頭人說法戒第五十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-207
+    span:
+    - body
+    - 8675
+    - 8675
+  label: 叉腰人說法戒第五十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-208
+    span:
+    - body
+    - 8698
+    - 8698
+  label: 著革屣人說法戒第五十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-209
+    span:
+    - body
+    - 8723
+    - 8723
+  label: 著木屐人說法戒第五十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-210
+    span:
+    - body
+    - 8748
+    - 8748
+  label: 騎乘人說法戒第五十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-211
+    span:
+    - body
+    - 8771
+    - 8771
+  label: 佛塔中宿戒第六十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-212
+    span:
+    - body
+    - 8793
+    - 8793
+  label: 藏物塔中戒第六十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-213
+    span:
+    - body
+    - 8818
+    - 8818
+  label: 著革屣入塔中戒第六十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-214
+    span:
+    - body
+    - 8841
+    - 8841
+  label: 捉革屣入塔中戒第六十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-215
+    span:
+    - body
+    - 8864
+    - 8864
+  label: 著革屣繞塔行戒第六十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-216
+    span:
+    - body
+    - 8887
+    - 8887
+  label: 著富羅入塔中戒第六十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-217
+    span:
+    - body
+    - 8910
+    - 8910
+  label: 捉富羅入塔中戒第六十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-218
+    span:
+    - body
+    - 8933
+    - 8933
+  label: 塔下坐留食戒第六十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-219
+    span:
+    - body
+    - 8957
+    - 8957
+  label: 塔下擔死屍過戒第六十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-220
+    span:
+    - body
+    - 8980
+    - 8980
+  label: 塔下埋死屍戒第六十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-221
+    span:
+    - body
+    - 9000
+    - 9000
+  label: 塔下燒死屍戒第七十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-222
+    span:
+    - body
+    - 9019
+    - 9019
+  label: 向塔燒死屍戒第七十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-223
+    span:
+    - body
+    - 9039
+    - 9039
+  label: 繞塔四邊燒死屍戒第七十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-224
+    span:
+    - body
+    - 9068
+    - 9068
+  label: 持死人衣牀塔下過戒第七十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-225
+    span:
+    - body
+    - 9101
+    - 9101
+  label: 塔下大小便戒第七十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-226
+    span:
+    - body
+    - 9121
+    - 9121
+  label: 向塔大小便戒第七十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-227
+    span:
+    - body
+    - 9141
+    - 9141
+  label: 繞塔四邊大小便戒第七十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-228
+    span:
+    - body
+    - 9170
+    - 9170
+  label: 持佛像至大小便戒第七十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-229
+    span:
+    - body
+    - 9195
+    - 9195
+  label: 塔下嚼楊枝戒第七十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-230
+    span:
+    - body
+    - 9215
+    - 9215
+  label: 向塔嚼楊枝戒七十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-231
+    span:
+    - body
+    - 9234
+    - 9234
+  label: 繞塔四邊嚼楊枝戒第八十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-232
+    span:
+    - body
+    - 9257
+    - 9257
+  label: 塔下涕唾戒第八十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-233
+    span:
+    - body
+    - 9275
+    - 9275
+  label: 向塔涕唾戒第八十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-234
+    span:
+    - body
+    - 9293
+    - 9293
+  label: 繞塔四邊涕唾戒第八十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-235
+    span:
+    - body
+    - 9315
+    - 9315
+  label: 向塔舒脚戒第八十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-236
+    span:
+    - body
+    - 9334
+    - 9334
+  label: 安佛下房戒第八十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-237
+    span:
+    - body
+    - 9358
+    - 9358
+  label: 人坐己立說法戒第八十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-238
+    span:
+    - body
+    - 9383
+    - 9383
+  label: 人臥己坐說法戒第八十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-239
+    span:
+    - body
+    - 9408
+    - 9408
+  label: 人在座己在非座說法戒第八十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-240
+    span:
+    - body
+    - 9439
+    - 9439
+  label: 人在高座說法戒第八十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-241
+    span:
+    - body
+    - 9468
+    - 9468
+  label: 人在前行說法戒第九十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-242
+    span:
+    - body
+    - 9496
+    - 9496
+  label: 人在高經行處說法戒第九十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-243
+    span:
+    - body
+    - 9531
+    - 9531
+  label: 人在道說法戒第九十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-244
+    span:
+    - body
+    - 9558
+    - 9558
+  label: 攜手道行戒第九十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-245
+    span:
+    - body
+    - 9577
+    - 9577
+  label: 上樹過人戒第九十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-246
+    span:
+    - body
+    - 9600
+    - 9600
+  label: 擔杖絡囊戒第九十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-247
+    span:
+    - body
+    - 9624
+    - 9624
+  label: 持杖人說法戒第九十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-248
+    span:
+    - body
+    - 9647
+    - 9647
+  label: 持劒人說法戒第九十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-249
+    span:
+    - body
+    - 9670
+    - 9670
+  label: 持鉾人說法戒第九十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-250
+    span:
+    - body
+    - 9693
+    - 9693
+  label: 持刀人說法戒第九十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-251
+    span:
+    - body
+    - 9716
+    - 9716
+  label: 持葢人說法戒第百
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-252
+    span:
+    - body
+    - 9773
+    - 9773
+  label: 七滅諍法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-253
+    span:
+    - body
+    - 9801
+    - 9801
+  label: 現前毗尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-254
+    span:
+    - body
+    - 9817
+    - 9817
+  label: 憶念毗尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-255
+    span:
+    - body
+    - 9833
+    - 9833
+  label: 不癡毗尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-256
+    span:
+    - body
+    - 9849
+    - 9849
+  label: 自言治
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-257
+    span:
+    - body
+    - 9862
+    - 9862
+  label: 多覓罪相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-258
+    span:
+    - body
+    - 9878
+    - 9878
+  label: 覓罪相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-259
+    span:
+    - body
+    - 9891
+    - 9891
+  label: 如艸覆地
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-260
+    span:
+    - body
+    - 9944
+    - 9944
+  label: 結語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-261
+    span:
+    - body
+    - 10667
+    - 10667
+  label: 字音
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-262
+    span:
+    - body
+    - 10669
+    - 10669
+  label: 前序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-263
+    span:
+    - body
+    - 10710
+    - 10710
+  label: 戒序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-264
+    span:
+    - body
+    - 10734
+    - 10734
+  label: 四夷
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-265
+    span:
+    - body
+    - 10747
+    - 10747
+  label: 十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-266
+    span:
+    - body
+    - 10782
+    - 10782
+  label: 三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-267
+    span:
+    - body
+    - 10845
+    - 10845
+  label: 九十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-268
+    span:
+    - body
+    - 10947
+    - 10947
+  label: 眾學
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-269
+    span:
+    - body
+    - 11003
+    - 11003
+  label: 略教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-270
+    span:
+    - body
+    - 11011
+    - 11011
+  label: 後序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-271
+    span:
+    - body
+    - 11020
+    - 11020
+  label: 咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0049_X_001-mulu-272
+    span:
+    - body
+    - 11086
+    - 11086
+  label: 後語
+  type: mulu
+  level: 1
+hash: sha256:059c37a9ec3bec1ddfa37781c70be71dd69f436d35e4d208410f72074736dab8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
